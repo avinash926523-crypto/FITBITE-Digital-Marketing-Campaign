@@ -14,7 +14,8 @@ Tagline: Fuel Your Day, The Healthy Way.
 - Build a strong social media presence.
 - Attract potential customers.
 - Generate website traffic and product enquiries.
-- Develop effective digital advertising strategies.
+- Develop effective digital advertising
+ strategies.
 
 3. Target Audience
 
